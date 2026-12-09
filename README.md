@@ -6,11 +6,12 @@ ACA/Marketplace agent & broker certification — Federal (FFM/CMS) and every Sta
 Plan Year 2027 · Built for Pinnacle Financial Services.
 
 ## Files
-- `index.html` — the page
+- `index.html` — the page, with an interactive US map near the top: click a state to see who certifies agents there, a short summary, and every official link from that state's card
 - `style.css` — styles (PFS brand: crimson #aa0e33, charcoal #2c2c2c, Roboto/Open Sans)
 - `pre65/index.html` — Pre-65 ACA Strategy Guide for agents & brokers (early retirees, MAGI, 400% FPL cliff, HSA strategy, built-in cliff calculator)
 - `pre65/Pre-65-ACA-Strategy-Guide-PY2027.pdf` — 7-page printable version of the guide with a client MAGI worksheet
-- `script.js` — client-side state search/filter (vanilla JS, no dependencies)
+- `script.js` — client-side state search/filter and the interactive map (vanilla JS, no dependencies). The map reads each state's details from the state cards (`data-summary`, links, badge) and the federal list on the page, so editing a card updates its popup too.
+- `scripts/build-us-map.mjs` — regenerates the inline map shapes in `index.html` from the public-domain us-atlas dataset (only needed if the map layout changes)
 - `assets/CMS-FFM-Registration-Guide-PY2027.pdf` — CMS returning-agent registration guide (linked from the Federal section)
 - `assets/favicon.svg` — site icon
 
